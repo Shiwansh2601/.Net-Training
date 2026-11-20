@@ -1,0 +1,14 @@
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\bin\Debug\net10.0\Singleton Design.exe
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\bin\Debug\net10.0\Singleton Design.deps.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\bin\Debug\net10.0\Singleton Design.runtimeconfig.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\bin\Debug\net10.0\Singleton Design.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\bin\Debug\net10.0\Singleton Design.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.AssemblyInfoInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.AssemblyInfo.cs
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.csproj.CoreCompileInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\refint\Singleton Design.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\Singleton Design.genruntimeconfig.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\Singleton Design\obj\Debug\net10.0\ref\Singleton Design.dll

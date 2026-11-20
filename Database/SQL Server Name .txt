@@ -1,0 +1,5 @@
+Shiwansh2812\LOCALDB#78F4F480
+
+
+My Sql Server Connection string :
+ @"Server=(localdb)\MSSQLLocalDB;Database=hcldb;Integrated Security=True;TrustServerCertificate=True;"

@@ -1,0 +1,3 @@
+My Connection string:-
+
+"Server=(localdb)\\MSSQLLocalDB;Database=DummyProject;Trusted_Connection=True;TrustServerCertificate=True;";

@@ -1,0 +1,28 @@
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.deps.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.AssemblyInfoInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.AssemblyInfo.cs
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.csproj.CoreCompileInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\refint\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\ref\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.exe
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.runtimeconfig.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day18\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.genruntimeconfig.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.exe
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.deps.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.runtimeconfig.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\bin\Debug\net10.0\EmployeeLibrary.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.AssemblyInfoInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.AssemblyInfo.cs
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.csproj.CoreCompileInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\refint\EmployeeLibrary.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\EmployeeLibrary.genruntimeconfig.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\UnitTesting & Code Coverage\EmployeeLibrary\obj\Debug\net10.0\ref\EmployeeLibrary.dll

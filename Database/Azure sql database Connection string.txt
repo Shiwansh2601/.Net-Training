@@ -1,0 +1,1 @@
+Server=tcp:shiwsql.database.windows.net,1433;Initial Catalog=shiwdbhcl;Persist Security Info=False;User ID=shiwadmin;Password={Shiw@123};MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;

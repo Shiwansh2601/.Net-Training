@@ -1,0 +1,303 @@
+
+Connection String: 
+
+ Data Source=(localdb)\MSSQLLocalDB;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Application Name="SQL Server Management Studio";Command Timeout=0
+
+
+
+
+
+# Prerequisites & Setup (Common to Both Approaches)
+
+### 1. Create the Web API Project
+
+```bash
+dotnet new webapi -n EmployeeMgmtApi
+cd EmployeeMgmtApi
+
+```
+
+### 2. Install Required NuGet Packages
+
+Run these commands in your project root terminal:
+
+```bash
+# Core SQL Server provider for Entity Framework Core
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+
+# Design-time tools needed for migrations & scaffolding
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+# EF Core CLI tooling
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+
+```
+
+Ensure the global EF CLI tool is installed and up to date:
+
+```bash
+dotnet tool install --global dotnet-ef
+# or update if already installed:
+dotnet tool update --global dotnet-ef
+
+```
+
+---
+
+# Approach 1: Database-First (Database $\rightarrow$ Code)
+
+Use this when the database `EMPMGNT` and tables `Employees` and `Departments` already exist in SQL Server LocalDB.
+
+### Step 1: Run the Scaffolding Command
+
+Generate the C# model classes and `DbContext` from the existing database:
+
+```bash
+dotnet ef dbcontext scaffold "Server=(localdb)\MSSQLLocalDB;Database=EMPMGNT;Integrated Security=True;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -o Models -c EmpMgmtDbContext -t Departments -t Employees --no-onconfiguring
+
+```
+
+* **`-o Models`**: Places the generated classes (`Employee.cs`, `Department.cs`, `EmpMgmtDbContext.cs`) inside the `Models` folder.
+* **`-c EmpMgmtDbContext`**: Names the generated `DbContext`.
+* **`-t Departments -t Employees`**: Scaffolds only these two tables.
+* **`--no-onconfiguring`**: Prevents hardcoding the connection string inside the generated `EmpMgmtDbContext.cs`.
+
+---
+
+### Step 2: Store Connection String in `appsettings.json`
+
+Open `appsettings.json` and add your connection string:
+
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(localdb)\\MSSQLLocalDB;Database=EMPMGNT;Integrated Security=True;TrustServerCertificate=True;"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+
+```
+
+---
+
+### Step 3: Register `DbContext` in `Program.cs`
+
+Open `Program.cs` and add the registration before `builder.Build()`:
+
+```csharp
+using Microsoft.EntityFrameworkCore;
+using EmployeeMgmtApi.Models;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+// Register DbContext with the Connection String
+builder.Services.AddDbContext<EmpMgmtDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+app.UseAuthorization();
+app.MapControllers();
+
+app.Run();
+
+```
+
+---
+
+# Approach 2: Code-First (Code $\rightarrow$ Database)
+
+Use this when you want to define your entities in C# first and let EF Core create/update the `EMPMGNT` database and tables.
+
+### Step 1: Store Connection String in `appsettings.json`
+
+Add the connection string directly to `appsettings.json`:
+
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(localdb)\\MSSQLLocalDB;Database=EMPMGNT;Integrated Security=True;TrustServerCertificate=True;"
+  }
+}
+
+```
+
+---
+
+### Step 2: Create Model Classes in `Models/`
+
+**`Models/Department.cs`**
+
+```csharp
+namespace EmployeeMgmtApi.Models
+{
+    public class Department
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+
+        // Navigation property: One Department has many Employees
+        public ICollection<Employee> Employees { get; set; } = new List<Employee>();
+    }
+}
+
+```
+
+**`Models/Employee.cs`**
+
+```csharp
+namespace EmployeeMgmtApi.Models
+{
+    public class Employee
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public int Age { get; set; }
+
+        // Foreign Key
+        public int DepartmentId { get; set; }
+        public Department? Department { get; set; }
+    }
+}
+
+```
+
+---
+
+### Step 3: Create the `DbContext` Class
+
+**`Data/EmpMgmtDbContext.cs`**
+
+```csharp
+using Microsoft.EntityFrameworkCore;
+using EmployeeMgmtApi.Models;
+
+namespace EmployeeMgmtApi.Data
+{
+    public class EmpMgmtDbContext : DbContext
+    {
+        public EmpMgmtDbContext(DbContextOptions<EmpMgmtDbContext> options) : base(options)
+        {
+        }
+
+        public DbSet<Department> Departments => Set<Department>();
+        public DbSet<Employee> Employees => Set<Employee>();
+    }
+}
+
+```
+
+---
+
+### Step 4: Register `DbContext` in `Program.cs`
+
+```csharp
+using Microsoft.EntityFrameworkCore;
+using EmployeeMgmtApi.Data;
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
+
+// Register DbContext
+builder.Services.AddDbContext<EmpMgmtDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+var app = builder.Build();
+app.MapControllers();
+app.Run();
+
+```
+
+---
+
+### Step 5: Run Migrations and Update Database
+
+Execute these CLI commands in the project root:
+
+```bash
+# 1. Build an initial migration snapshot from your C# models
+dotnet ef migrations add InitialCreate
+
+# 2. Apply the migration to create the EMPMGNT database and tables
+dotnet ef database update
+
+```
+
+*(If using Visual Studio's Package Manager Console, use `Add-Migration InitialCreate` and `Update-Database` instead.)*
+
+---
+
+# Verification: Injecting into a Controller (Same for Both)
+
+Regardless of which approach created the `EmpMgmtDbContext`, you consume it via Dependency Injection the exact same way:
+
+**`Controllers/EmployeesController.cs`**
+
+```csharp
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using EmployeeMgmtApi.Data; // or EmployeeMgmtApi.Models depending on your namespace
+using EmployeeMgmtApi.Models;
+
+namespace EmployeeMgmtApi.Controllers
+{
+    [ApiController]
+    [Route("api/[controller]")]
+    public class EmployeesController : ControllerBase
+    {
+        private readonly EmpMgmtDbContext _context;
+
+        // DI Container automatically passes in EmpMgmtDbContext
+        public EmployeesController(EmpMgmtDbContext context)
+        {
+            _context = context;
+        }
+
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<Employee>>> GetEmployees()
+        {
+            return await _context.Employees
+                                 .Include(e => e.Department)
+                                 .ToListAsync();
+        }
+
+        [HttpPost]
+        public async Task<ActionResult<Employee>> CreateEmployee(Employee employee)
+        {
+            _context.Employees.Add(employee);
+            await _context.SaveChangesAsync();
+            return CreatedAtAction(nameof(GetEmployees), new { id = employee.Id }, employee);
+        }
+    }
+}
+
+```
+
+---
+
+# Quick Command Cheat Sheet
+
+| Task | Database-First | Code-First |
+| --- | --- | --- |
+| **Create Schema** | Handled in SSMS / SQL Server script | `dotnet ef migrations add <Name>` |
+| **Sync Code & DB** | `dotnet ef dbcontext scaffold "..." <Provider> -o Models --force` | `dotnet ef database update` |
+| **Remove Last Change** | Re-run scaffold command with `--force` | `dotnet ef migrations remove` |

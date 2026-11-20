@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-7 col-lg-6 text-center">
+        <div class="card border-0 shadow-sm rounded-4 p-5 bg-white">
+            <div class="mb-3">
+                <i class="bi bi-shield-x text-danger display-1"></i>
+            </div>
+            <h2 class="fw-bold text-dark mb-2">403 - Access Denied</h2>
+            <p class="text-muted mb-4 lead">
+                You do not have the required administrative permissions to access this action or resource.
+            </p>
+            <div class="alert alert-warning py-2 small mb-4">
+                <i class="bi bi-info-circle me-1"></i>
+                <strong>Role-Based Authorization:</strong> This endpoint requires the <code>Admin</code> role.
+                Your current account is signed in as a standard <code>User</code>.
+            </div>
+            <div class="d-flex justify-content-center gap-2">
+                <a asp-controller="Employee" asp-action="Index" class="btn btn-primary px-4">
+                    <i class="bi bi-arrow-left me-1"></i> Back to Employee Directory
+                </a>
+                <a asp-controller="Account" asp-action="Logout" class="btn btn-outline-secondary px-3">
+                    Switch Account
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

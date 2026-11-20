@@ -1,0 +1,128 @@
+@{
+    ViewData["Title"] = "Welcome - Employee Management System";
+}
+
+<!-- Hero Welcome Section -->
+<div class="row align-items-center py-5">
+    <div class="col-lg-7">
+        <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill fw-semibold mb-3">
+            <i class="bi bi-code-slash me-1"></i> ASP.NET Core MVC &bull; Razor Programming &bull; EF Core
+        </span>
+        <h1 class="display-4 fw-bold text-dark lh-sm mb-3">
+            Employee Management System
+        </h1>
+        <p class="lead text-muted mb-4">
+            A complete, easy-to-understand sample project demonstrating 
+            <strong>Model-View-Controller (MVC) architecture</strong>, <strong>Razor syntax</strong>, 
+            <strong>Full CRUD + PATCH level operations</strong>, <strong>Cookie Authentication & Role-based Authorization</strong>, 
+            and <strong>Global Exception Handling</strong> backed by <strong>SQL Server</strong>.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3">
+            @if (User.Identity != null && User.Identity.IsAuthenticated)
+            {
+                <a asp-controller="Employee" asp-action="Index" class="btn btn-primary btn-lg px-4 shadow-sm">
+                    <i class="bi bi-people-fill me-2"></i> Open Employee Directory
+                </a>
+                <a asp-controller="Employee" asp-action="Create" class="btn btn-outline-success btn-lg px-4">
+                    <i class="bi bi-person-plus-fill me-2"></i> Register Employee
+                </a>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg px-4 shadow-sm">
+                    <i class="bi bi-box-arrow-in-right me-2"></i> Sign In to System
+                </a>
+                <a asp-controller="Account" asp-action="Register" class="btn btn-outline-primary btn-lg px-4">
+                    <i class="bi bi-person-plus me-2"></i> Register Account
+                </a>
+            }
+        </div>
+    </div>
+
+    <div class="col-lg-5 mt-4 mt-lg-0">
+        <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white p-4">
+            <h5 class="fw-bold text-dark mb-3">
+                <i class="bi bi-mortarboard-fill text-primary me-2"></i>Core Architecture Covered
+            </h5>
+            <ul class="list-unstyled mb-0">
+                <li class="d-flex align-items-start mb-3">
+                    <div class="bg-primary text-white rounded-circle p-2 me-3 d-flex align-items-center justify-content-center" style="width:36px; height:36px;">
+                        <i class="bi bi-layers-fill"></i>
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark">MVC Architecture</strong>
+                        <small class="text-muted">Clear separation between Models (Data), Views (Razor UI), and Controllers (Business logic).</small>
+                    </div>
+                </li>
+                <li class="d-flex align-items-start mb-3">
+                    <div class="bg-success text-white rounded-circle p-2 me-3 d-flex align-items-center justify-content-center" style="width:36px; height:36px;">
+                        <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark">CRUD + Partial PATCH</strong>
+                        <small class="text-muted">Create, Read, Update, Delete records, plus an interactive AJAX PATCH operation to update individual fields.</small>
+                    </div>
+                </li>
+                <li class="d-flex align-items-start mb-3">
+                    <div class="bg-warning text-dark rounded-circle p-2 me-3 d-flex align-items-center justify-content-center" style="width:36px; height:36px;">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark">Auth & Authorization</strong>
+                        <small class="text-muted">Cookie authentication with Role-Based Access Control (Admin vs standard User).</small>
+                    </div>
+                </li>
+                <li class="d-flex align-items-start">
+                    <div class="bg-danger text-white rounded-circle p-2 me-3 d-flex align-items-center justify-content-center" style="width:36px; height:36px;">
+                        <i class="bi bi-shield-exclamation"></i>
+                    </div>
+                    <div>
+                        <strong class="d-block text-dark">Exception Handling</strong>
+                        <small class="text-muted">Global exception middleware pipeline and try-catch blocks with custom friendly error views.</small>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Architecture Details Row -->
+<div class="row g-4 mb-5">
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm rounded-3 p-3 bg-white">
+            <div class="card-body">
+                <div class="text-primary fs-3 mb-2"><i class="bi bi-filetype-cshtml"></i></div>
+                <h5 class="fw-bold">Razor Programming</h5>
+                <p class="text-muted small">
+                    Explore Razor syntax: <code>@@model</code>, Tag Helpers (<code>asp-for</code>, <code>asp-action</code>, <code>asp-validation-for</code>), conditional blocks, and layout templating.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm rounded-3 p-3 bg-white">
+            <div class="card-body">
+                <div class="text-success fs-3 mb-2"><i class="bi bi-database-check"></i></div>
+                <h5 class="fw-bold">EF Core + SQL Server</h5>
+                <p class="text-muted small">
+                    Entity Framework Core Code-First ORM mapped directly to local Microsoft SQL Server with automatic schema initialization and demo data seeding.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm rounded-3 p-3 bg-white">
+            <div class="card-body">
+                <div class="text-danger fs-3 mb-2"><i class="bi bi-bug"></i></div>
+                <h5 class="fw-bold">Test Exception Handler</h5>
+                <p class="text-muted small mb-3">
+                    See how ASP.NET Core catches unhandled exceptions gracefully and redirects to the custom error page.
+                </p>
+                <a asp-controller="Home" asp-action="SimulateError" class="btn btn-outline-danger btn-sm" target="_blank">
+                    <i class="bi bi-play-circle me-1"></i> Trigger Test Exception
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

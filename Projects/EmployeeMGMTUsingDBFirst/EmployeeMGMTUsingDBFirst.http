@@ -1,0 +1,6 @@
+@EmployeeMGMTUsingDBFirst_HostAddress = http://localhost:5157
+
+GET {{EmployeeMGMTUsingDBFirst_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

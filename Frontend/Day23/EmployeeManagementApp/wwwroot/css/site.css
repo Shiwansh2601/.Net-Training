@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Custom CSS for Employee Management System
+   Styling: Pure CSS & Bootstrap 5
+   ========================================================================== */
+
+:root {
+    --brand-primary: #0d6efd;
+    --brand-dark: #212529;
+    --bg-light-soft: #f8f9fa;
+    --border-color-soft: #e9ecef;
+}
+
+body {
+    background-color: #f4f6f9;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #333333;
+}
+
+/* Card Enhancements */
+.card {
+    border-radius: 0.75rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.04);
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/* Table Enhancements */
+.table {
+    margin-bottom: 0;
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.85rem 1rem;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafd;
+}
+
+/* Avatar styling */
+.avatar-circle {
+    font-size: 0.95rem;
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    box-shadow: 0 2px 4px rgba(13, 110, 253, 0.25);
+    flex-shrink: 0;
+}
+
+/* Subtle link hover effects */
+.hover-primary:hover {
+    color: var(--brand-primary) !important;
+}
+
+/* Form Controls */
+.form-control:focus, .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* Badge Enhancements */
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* Modal styling polish */
+.modal-content {
+    border-radius: 0.75rem;
+    border: none;
+}
+
+/* Custom button tweaks */
+.btn-xs {
+    padding: 0.15rem 0.4rem;
+    font-size: 0.75rem;
+    border-radius: 0.3rem;
+}
+
+/* Navigation bar brand */
+.navbar-brand {
+    font-size: 1.25rem;
+    letter-spacing: -0.2px;
+}

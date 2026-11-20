@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Day15_EmployeeService.Controllers.EmployeeController",
+    "Method": "PostEmployeeList",
+    "RelativePath": "api/Employee/addEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Day15_EmployeeService.Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Day15_EmployeeService.Controllers.EmployeeController",
+    "Method": "GetEmployeeList",
+    "RelativePath": "api/Employee/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

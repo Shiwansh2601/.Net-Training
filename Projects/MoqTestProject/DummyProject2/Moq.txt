@@ -1,0 +1,143 @@
+Mock test:-
+
+Moq(library) is a mocking framework for dotnet that is used in unit test to create mock objects for dependencies, 
+configure their expected behaviour, provide predefined values, and specific methods or properties were called as expected.
+2-Moq allows to replace real dependencies with a fake object or during a unit test so that we can test class independently without using the actual dependency
+    for eg:-In our application 
+    DepartmentService depends on IDepartmentRepository
+
+Actual Pipeline:-
+DepartmentService...RealRepository.....context...SqlServer
+
+After Implementing Moq test
+
+DepartmentService...RealRepository.....Moq
+
+
+
+
+
+
+### Understanding Unit Testing & Mocking with Moq
+
+* **What is Moq?**
+* A popular open-source mocking library designed specifically for .NET
+* Used in unit testing to simulate the behavior of interfaces or abstract classes without instantiating actual implementations.
+
+
+* **Primary Purpose of Mocking:**
+* **Isolation:** Tests a single unit of logic (e.g., `DepartmentService`) independently from external systems.
+* **Speed & Reliability:** Eliminates reliance on network calls, disk I/O, or real database engines, making test suites run in milliseconds.
+* **Predictability:** Allows developers to hardcode specific inputs, return values, or simulated errors (such as network drops or null references).
+
+
+
+---
+
+### Pipeline Comparison: Real Execution vs. Unit Test with Moq
+
+* **Production Runtime Pipeline:**
+
+$$\text{DepartmentService} \longrightarrow \text{DepartmentRepository} \longrightarrow \text{EF Core DbContext} \longrightarrow \text{SQL Server}$$
+
+
+* Requires a live database connection and data seeding.
+* Slow execution and susceptible to side-effects (e.g., leftover dirty data, connection drops).
+
+
+* **Unit Test Pipeline (Using Moq):**
+
+$$\text{DepartmentService} \longrightarrow \text{Mock<IDepartmentRepository>.Object} \longrightarrow \text{In-Memory Fake Response}$$
+
+
+* The real database, EF Core, and actual repository are bypassed entirely.
+* Only the business rules inside `DepartmentService` are evaluated.
+
+
+
+---
+
+### Core Capabilities of Moq
+
+* **Creating Mock Objects:**
+* Uses `new Mock<TInterface>()` to instantiate a fake implementation of an interface.
+* Accesses the mocked instance via `mockRepo.Object`.
+
+
+* **Configuring Behavior (`Setup` & `Returns`):**
+* Defines what a method should return when called with specific arguments.
+* Example: `.Setup(repo => repo.GetById(1)).Returns(new Department { ... })`
+
+
+* **Simulating Arguments (`It.IsAny<T>`):**
+* Allows matching flexible inputs rather than fixed parameters.
+* Example: `It.IsAny<int>()` matches any integer passed to the method.
+
+
+* **Behavior Verification (`Verify`):**
+* Validates whether a specific dependency method was invoked during the execution.
+* Can assert execution counts: `Times.Once()`, `Times.Never()`, or `Times.Exactly(n)`.
+
+
+* **Simulating Edge Cases & Exceptions (`Throws`):**
+* Simulates database failures, timeouts, or invalid states without modifying production code.
+* Example: `.Setup(repo => repo.Delete(99)).Throws(new KeyNotFoundException())`
+
+
+
+---
+
+### Step-by-Step Code Example
+
+#### 1. Setup & Execution (AAA Pattern: Arrange, Act, Assert)
+
+```csharp
+using Moq;
+using Xunit;
+using DummyProject.Models;
+using DummyProject.Repositories;
+using DummyProject.Services;
+
+public class DepartmentServiceTests
+{
+    [Fact]
+    public void GetById_WhenDepartmentExists_ReturnsDepartment()
+    {
+        // 1. Arrange: Create the fake dependency
+        var mockRepo = new Mock<IDepartmentRepository>();
+        
+        var expectedDepartment = new Department 
+        { 
+            DepartmentId = 1, 
+            DepartmentName = "Engineering", 
+            DepartmentLocation = "Building B" 
+        };
+
+        // Tell the mock what to return when GetById(1) is called
+        mockRepo.Setup(repo => repo.GetById(1))
+                .Returns(expectedDepartment);
+
+        // Inject the mock object into the real service
+        var service = new DepartmentService(mockRepo.Object);
+
+        // 2. Act: Execute the method under test
+        var result = service.GetById(1);
+
+        // 3. Assert: Verify the result and ensure repository method was called
+        Assert.NotNull(result);
+        Assert.Equal("Engineering", result.DepartmentName);
+        
+        // Ensure GetById was called exactly once with argument 1
+        mockRepo.Verify(repo => repo.GetById(1), Times.Once);
+    }
+}
+
+```
+
+---
+
+### Key Takeaways for Quick Revision
+
+* **Target of the Test:** Always test the *Service logic*, never test the mock itself.
+* **Interface Dependency:** Moq requires classes to depend on interfaces (e.g., `IDepartmentRepository`) rather than concrete classes for loose coupling.
+* **No Database Touched:** A unit test using Moq executes entirely in CPU memory without triggering SQL Server or EF Core change trackers.

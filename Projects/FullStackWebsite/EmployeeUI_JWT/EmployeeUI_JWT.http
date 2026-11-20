@@ -1,0 +1,6 @@
+@EmployeeUI_JWT_HostAddress = http://localhost:5053
+
+GET {{EmployeeUI_JWT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

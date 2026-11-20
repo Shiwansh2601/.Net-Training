@@ -1,0 +1,527 @@
+@model EmployeeManagementApp.Models.ViewModels.EmployeeDashboardViewModel
+
+@{
+    ViewData["Title"] = "Employee Directory";
+}
+
+<!-- ========================================================================= -->
+<!-- 1. DASHBOARD KPI CARDS SECTION -->
+<!-- Demonstrates aggregating and displaying Model data in Razor -->
+<!-- ========================================================================= -->
+<div class="row g-3 mb-4">
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-primary border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">Total Staff</div>
+                        <div class="fs-4 fw-bold text-primary">@Model.TotalEmployees</div>
+                    </div>
+                    <div class="p-2 bg-primary bg-opacity-10 text-primary rounded-circle">
+                        <i class="bi bi-people-fill fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-success border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">Active</div>
+                        <div class="fs-4 fw-bold text-success">@Model.ActiveEmployees</div>
+                    </div>
+                    <div class="p-2 bg-success bg-opacity-10 text-success rounded-circle">
+                        <i class="bi bi-check-circle-fill fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-warning border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">On Leave</div>
+                        <div class="fs-4 fw-bold text-warning">@Model.OnLeaveEmployees</div>
+                    </div>
+                    <div class="p-2 bg-warning bg-opacity-10 text-warning rounded-circle">
+                        <i class="bi bi-clock-history fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-secondary border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">Inactive</div>
+                        <div class="fs-4 fw-bold text-secondary">@Model.InactiveEmployees</div>
+                    </div>
+                    <div class="p-2 bg-secondary bg-opacity-10 text-secondary rounded-circle">
+                        <i class="bi bi-person-x-fill fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-info border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">Departments</div>
+                        <div class="fs-4 fw-bold text-info">@Model.TotalDepartments</div>
+                    </div>
+                    <div class="p-2 bg-info bg-opacity-10 text-info rounded-circle">
+                        <i class="bi bi-diagram-3-fill fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-2 col-md-4 col-sm-6">
+        <div class="card border-0 shadow-sm rounded-3 h-100 bg-white border-start border-dark border-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <div class="text-uppercase text-muted fw-bold small">Monthly Payroll</div>
+                        <div class="fs-5 fw-bold text-dark">₹@Model.TotalPayroll.ToString("N0")</div>
+                    </div>
+                    <div class="p-2 bg-dark bg-opacity-10 text-dark rounded-circle">
+                        <i class="bi bi-cash-stack fs-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================================================= -->
+<!-- 2. FILTER & SEARCH CONTROL BAR -->
+<!-- Form GET submission preserving query strings in URL -->
+<!-- ========================================================================= -->
+<div class="card border-0 shadow-sm rounded-3 mb-4 bg-white">
+    <div class="card-body p-3">
+        <form method="get" asp-controller="Employee" asp-action="Index" class="row g-2 align-items-center">
+            <!-- Search Input -->
+            <div class="col-lg-4 col-md-6">
+                <div class="input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="bi bi-search text-muted"></i></span>
+                    <input type="text" name="search" value="@Model.SearchTerm" class="form-control bg-light border-start-0" 
+                           placeholder="Search by name, email, or role..." id="searchInput" />
+                </div>
+            </div>
+
+            <!-- Department Filter Dropdown -->
+            <div class="col-lg-3 col-md-3 col-sm-6">
+                <select name="department" class="form-select bg-light">
+                    <option value="">All Departments</option>
+                    @foreach (var dept in Model.DepartmentList)
+                    {
+                        <option value="@dept" selected="@(Model.SelectedDepartment == dept ? "selected" : null)">@dept</option>
+                    }
+                </select>
+            </div>
+
+            <!-- Status Filter Dropdown -->
+            <div class="col-lg-2 col-md-3 col-sm-6">
+                <select name="status" class="form-select bg-light">
+                    <option value="">All Statuses</option>
+                    <option value="Active" selected="@(Model.SelectedStatus == "Active" ? "selected" : null)">Active</option>
+                    <option value="On Leave" selected="@(Model.SelectedStatus == "On Leave" ? "selected" : null)">On Leave</option>
+                    <option value="Inactive" selected="@(Model.SelectedStatus == "Inactive" ? "selected" : null)">Inactive</option>
+                </select>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="col-lg-3 col-md-12 d-flex gap-2 justify-content-lg-end">
+                <button type="submit" class="btn btn-primary px-3">
+                    <i class="bi bi-funnel me-1"></i> Filter
+                </button>
+                <a asp-action="Index" class="btn btn-outline-secondary px-3">
+                    <i class="bi bi-arrow-counterclockwise"></i> Reset
+                </a>
+                <a asp-action="Create" class="btn btn-success px-3 ms-auto ms-lg-0">
+                    <i class="bi bi-person-plus-fill me-1"></i> Add New
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- ========================================================================= -->
+<!-- 3. EMPLOYEE DATA TABLE -->
+<!-- Demonstrates Razor @@foreach loop and conditional status badges -->
+<!-- ========================================================================= -->
+<div class="card border-0 shadow-sm rounded-3 bg-white overflow-hidden">
+    <div class="card-header bg-white py-3 border-bottom d-flex justify-content-between align-items-center">
+        <h5 class="mb-0 fw-bold text-dark">
+            <i class="bi bi-person-lines-fill me-2 text-primary"></i>Employee Records
+            <span class="badge bg-light text-dark border ms-2">@(Model.Employees.Count()) records</span>
+        </h5>
+        <span class="small text-muted">
+            <i class="bi bi-info-circle me-1"></i>
+            Click <strong>Quick Patch</strong> to modify specific fields via AJAX.
+        </span>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0" id="employeeTable">
+            <thead class="table-light">
+                <tr class="text-uppercase small fw-bold text-muted">
+                    <th scope="col" style="width: 70px;">ID</th>
+                    <th scope="col">Employee Details</th>
+                    <th scope="col">Contact</th>
+                    <th scope="col">Department</th>
+                    <th scope="col">Designation</th>
+                    <th scope="col">Salary</th>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="text-end" style="min-width: 220px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @* Check if any records were returned *@
+                @if (!Model.Employees.Any())
+                {
+                    <tr>
+                        <td colspan="8" class="text-center py-5 text-muted">
+                            <i class="bi bi-folder-x fs-1 d-block mb-2 text-secondary"></i>
+                            <h5>No Employees Found</h5>
+                            <p class="small mb-3">No employee records match the given search/filter criteria.</p>
+                            <a asp-action="Create" class="btn btn-sm btn-primary">
+                                <i class="bi bi-person-plus me-1"></i> Add First Employee
+                            </a>
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @* Razor @@foreach loop iterates over the IEnumerable<Employee> collection *@
+                    @foreach (var emp in Model.Employees)
+                    {
+                        <tr id="row-@emp.Id">
+                            <td class="fw-bold text-secondary">#@emp.Id</td>
+                            <td>
+                                <div class="d-flex align-items-center">
+                                    <div class="avatar-circle me-2 bg-primary text-white fw-bold d-flex align-items-center justify-content-center rounded-circle" style="width: 38px; height: 38px;">
+                                        @(emp.FullName.Length > 0 ? emp.FullName.Substring(0, 1).ToUpper() : "?")
+                                    </div>
+                                    <div>
+                                        <!-- Link to Details using asp-route-id Tag Helper -->
+                                        <a asp-action="Details" asp-route-id="@emp.Id" class="text-decoration-none fw-bold text-dark hover-primary emp-name">
+                                            @emp.FullName
+                                        </a>
+                                        <div class="small text-muted emp-email">@emp.Email</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <div><i class="bi bi-phone text-muted me-1"></i>@emp.Mobile</div>
+                                <div class="small text-muted">Age: @emp.Age yrs</div>
+                            </td>
+                            <td>
+                                <span class="badge bg-light text-primary border border-primary-subtle px-2 py-1 emp-dept">
+                                    <i class="bi bi-building me-1"></i>@emp.Department
+                                </span>
+                            </td>
+                            <td class="emp-desig fw-medium">@emp.Designation</td>
+                            <td class="fw-bold emp-salary">₹@emp.Salary.ToString("N2")</td>
+                            <td>
+                                @* Conditional styling for Employee Status badge *@
+                                @if (emp.Status == "Active")
+                                {
+                                    <span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1 emp-status">
+                                        <i class="bi bi-check-circle me-1"></i>Active
+                                    </span>
+                                }
+                                else if (emp.Status == "On Leave")
+                                {
+                                    <span class="badge bg-warning-subtle text-warning border border-warning-subtle px-2 py-1 emp-status">
+                                        <i class="bi bi-clock me-1"></i>On Leave
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger-subtle text-danger border border-danger-subtle px-2 py-1 emp-status">
+                                        <i class="bi bi-dash-circle me-1"></i>Inactive
+                                    </span>
+                                }
+                            </td>
+                            <td class="text-end">
+                                <div class="btn-group btn-group-sm" role="group">
+                                    <!-- Read: Details button -->
+                                    <a asp-action="Details" asp-route-id="@emp.Id" class="btn btn-outline-info" title="View Full Profile">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                    <!-- Update: Full Edit Form button -->
+                                    <a asp-action="Edit" asp-route-id="@emp.Id" class="btn btn-outline-primary" title="Full Edit">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+
+                                    <!-- PATCH: Partial Update Modal Trigger (Interactive JS + REST PATCH) -->
+                                    <button type="button" class="btn btn-outline-warning text-dark btn-patch-trigger" title="Quick Patch (AJAX Partial Update)"
+                                            data-id="@emp.Id"
+                                            data-name="@emp.FullName"
+                                            data-dept="@emp.Department"
+                                            data-desig="@emp.Designation"
+                                            data-salary="@emp.Salary"
+                                            data-status="@emp.Status">
+                                        <i class="bi bi-lightning-charge"></i> Patch
+                                    </button>
+
+                                    <!-- Delete: Admin-Only with Confirmation Modal -->
+                                    @if (User.IsInRole("Admin"))
+                                    {
+                                        <button type="button" class="btn btn-outline-danger btn-delete-trigger" title="Delete Employee"
+                                                data-id="@emp.Id"
+                                                data-name="@emp.FullName">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    }
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ========================================================================= -->
+<!-- 4. QUICK PATCH MODAL (Demonstrates Partial PATCH Operation via AJAX) -->
+<!-- Sends HTTP PATCH request with only modified fields -->
+<!-- ========================================================================= -->
+<div class="modal fade" id="patchModal" tabindex="-1" aria-labelledby="patchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content shadow">
+            <div class="modal-header bg-warning bg-opacity-25 border-bottom">
+                <h5 class="modal-title fw-bold" id="patchModalLabel">
+                    <i class="bi bi-lightning-charge-fill text-warning me-2"></i>Quick Patch Update
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="small text-muted mb-3">
+                    <strong>PATCH Concept:</strong> Updates only the specified fields below without re-sending
+                    the entire Employee record (no need for Name, Email, Age, etc.).
+                </p>
+
+                <!-- Feedback alert container inside modal -->
+                <div id="patchAlert" class="alert d-none py-2 px-3 small" role="alert"></div>
+
+                <form id="patchForm">
+                    <input type="hidden" id="patchEmpId" />
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Employee</label>
+                        <input type="text" id="patchEmpName" class="form-control bg-light" readonly />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="patchDepartment" class="form-label fw-semibold">Department</label>
+                        <select id="patchDepartment" class="form-select">
+                            <option value="IT">IT</option>
+                            <option value="CS">CS</option>
+                            <option value="HR">HR</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Operations">Operations</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="patchDesignation" class="form-label fw-semibold">Designation</label>
+                        <input type="text" id="patchDesignation" class="form-control" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="patchSalary" class="form-label fw-semibold">Monthly Salary (₹)</label>
+                        <input type="number" id="patchSalary" class="form-control" step="1000" min="10000" max="1000000" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="patchStatus" class="form-label fw-semibold">Status</label>
+                        <select id="patchStatus" class="form-select">
+                            <option value="Active">Active</option>
+                            <option value="On Leave">On Leave</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer bg-light">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-warning fw-bold" id="btnSavePatch">
+                    <span id="patchSpinner" class="spinner-border spinner-border-sm me-1 d-none" role="status"></span>
+                    <i class="bi bi-check2-circle me-1"></i> Apply Patch
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================================================================= -->
+<!-- 5. DELETE CONFIRMATION MODAL (Admin Only) -->
+<!-- ========================================================================= -->
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content shadow">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title fw-bold" id="deleteModalLabel">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>Confirm Deletion
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body py-4">
+                <p class="mb-1">Are you sure you want to permanently delete employee:</p>
+                <h5 class="fw-bold text-danger" id="deleteEmployeeName"></h5>
+                <p class="small text-muted mb-0">This action cannot be undone. All database records for this employee will be removed.</p>
+            </div>
+            <div class="modal-footer bg-light">
+                <form id="deleteForm" asp-controller="Employee" asp-action="Delete" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" id="deleteEmployeeId" />
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-danger fw-bold">
+                        <i class="bi bi-trash-fill me-1"></i> Delete Permanently
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Client-side script handling PATCH AJAX request and Modals -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Attach click listeners for Patch buttons using data-* attributes
+            document.querySelectorAll('.btn-patch-trigger').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    const name = this.getAttribute('data-name');
+                    const dept = this.getAttribute('data-dept');
+                    const desig = this.getAttribute('data-desig');
+                    const salary = this.getAttribute('data-salary');
+                    const status = this.getAttribute('data-status');
+
+                    document.getElementById('patchEmpId').value = id;
+                    document.getElementById('patchEmpName').value = name;
+                    document.getElementById('patchDepartment').value = dept;
+                    document.getElementById('patchDesignation').value = desig;
+                    document.getElementById('patchSalary').value = salary;
+                    document.getElementById('patchStatus').value = status;
+
+                    const alertBox = document.getElementById('patchAlert');
+                    alertBox.className = 'alert d-none';
+                    alertBox.textContent = '';
+
+                    const modal = new bootstrap.Modal(document.getElementById('patchModal'));
+                    modal.show();
+                });
+            });
+
+            // Attach click listeners for Delete buttons
+            document.querySelectorAll('.btn-delete-trigger').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const id = this.getAttribute('data-id');
+                    const name = this.getAttribute('data-name');
+
+                    document.getElementById('deleteEmployeeId').value = id;
+                    document.getElementById('deleteEmployeeName').textContent = '#' + id + ' - ' + name;
+
+                    const modal = new bootstrap.Modal(document.getElementById('deleteModal'));
+                    modal.show();
+                });
+            });
+
+            // Handle Apply Patch click
+            const btnSavePatch = document.getElementById('btnSavePatch');
+            if (btnSavePatch) {
+                btnSavePatch.addEventListener('click', async function() {
+                    const id = parseInt(document.getElementById('patchEmpId').value);
+                    const department = document.getElementById('patchDepartment').value;
+                    const designation = document.getElementById('patchDesignation').value;
+                    const salary = parseFloat(document.getElementById('patchSalary').value);
+                    const status = document.getElementById('patchStatus').value;
+
+                    const spinner = document.getElementById('patchSpinner');
+                    const alertBox = document.getElementById('patchAlert');
+
+                    const payload = {
+                        id: id,
+                        department: department,
+                        designation: designation,
+                        salary: salary,
+                        status: status
+                    };
+
+                    try {
+                        spinner.classList.remove('d-none');
+                        btnSavePatch.disabled = true;
+
+                        const response = await fetch('/Employee/Patch', {
+                            method: 'PATCH',
+                            headers: {
+                                'Content-Type': 'application/json'
+                            },
+                            body: JSON.stringify(payload)
+                        });
+
+                        const result = await response.json();
+
+                        if (response.ok && result.success) {
+                            alertBox.className = 'alert alert-success py-2 px-3 small';
+                            alertBox.textContent = result.message;
+
+                            // Dynamically update the row in the table without reload
+                            const row = document.getElementById('row-' + id);
+                            if (row) {
+                                row.querySelector('.emp-dept').innerHTML = '<i class="bi bi-building me-1"></i>' + result.data.department;
+                                row.querySelector('.emp-desig').textContent = result.data.designation;
+                                row.querySelector('.emp-salary').textContent = '₹' + result.data.salary;
+
+                                let badgeHtml = '';
+                                if (result.data.status === 'Active') {
+                                    badgeHtml = '<span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1 emp-status"><i class="bi bi-check-circle me-1"></i>Active</span>';
+                                } else if (result.data.status === 'On Leave') {
+                                    badgeHtml = '<span class="badge bg-warning-subtle text-warning border border-warning-subtle px-2 py-1 emp-status"><i class="bi bi-clock me-1"></i>On Leave</span>';
+                                } else {
+                                    badgeHtml = '<span class="badge bg-danger-subtle text-danger border border-danger-subtle px-2 py-1 emp-status"><i class="bi bi-dash-circle me-1"></i>Inactive</span>';
+                                }
+                                row.querySelector('td:nth-child(7)').innerHTML = badgeHtml;
+                            }
+
+                            setTimeout(function() {
+                                const modalEl = document.getElementById('patchModal');
+                                const modalInstance = bootstrap.Modal.getInstance(modalEl);
+                                if (modalInstance) modalInstance.hide();
+                            }, 800);
+                        } else {
+                            alertBox.className = 'alert alert-danger py-2 px-3 small';
+                            alertBox.textContent = result.message || 'Failed to update employee via PATCH.';
+                        }
+                    } catch (err) {
+                        alertBox.className = 'alert alert-danger py-2 px-3 small';
+                        alertBox.textContent = 'Server or network error while applying patch.';
+                    } finally {
+                        spinner.classList.add('d-none');
+                        btnSavePatch.disabled = false;
+                    }
+                });
+            }
+        });
+    </script>
+}

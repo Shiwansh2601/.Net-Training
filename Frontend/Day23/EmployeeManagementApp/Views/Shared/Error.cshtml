@@ -1,0 +1,65 @@
+@model ErrorViewModel
+
+@{
+    ViewData["Title"] = $"Error {Model.StatusCode}";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-lg-7 text-center">
+        <div class="card border-0 shadow-sm rounded-4 p-5 bg-white">
+            <div class="mb-3">
+                <i class="bi bi-exclamation-octagon-fill text-danger display-2"></i>
+            </div>
+
+            <h1 class="display-6 fw-bold text-dark mb-2">Something Went Wrong</h1>
+            <p class="text-muted lead mb-4">
+                @(Model.ErrorMessage ?? "An unexpected exception was encountered while processing your request.")
+            </p>
+
+            <!-- Technical Diagnostics Card (Controlled Exception Handling) -->
+            <div class="bg-light p-3 rounded-3 text-start mb-4 border">
+                <div class="small fw-bold text-uppercase text-muted mb-2">
+                    <i class="bi bi-bug me-1"></i> Diagnostic Information:
+                </div>
+                <div class="row g-2 small">
+                    <div class="col-sm-4 text-muted">Status Code:</div>
+                    <div class="col-sm-8 fw-semibold">@Model.StatusCode</div>
+
+                    @if (!string.IsNullOrEmpty(Model.Path))
+                    {
+                        <div class="col-sm-4 text-muted">Requested Path:</div>
+                        <div class="col-sm-8"><code>@Model.Path</code></div>
+                    }
+
+                    @if (!string.IsNullOrEmpty(Model.ExceptionType))
+                    {
+                        <div class="col-sm-4 text-muted">Exception Type:</div>
+                        <div class="col-sm-8"><span class="badge bg-danger">@Model.ExceptionType</span></div>
+                    }
+
+                    @if (Model.ShowRequestId)
+                    {
+                        <div class="col-sm-4 text-muted">Request ID:</div>
+                        <div class="col-sm-8"><code>@Model.RequestId</code></div>
+                    }
+                </div>
+            </div>
+
+            <!-- Learning Note -->
+            <div class="alert alert-info py-2 small mb-4 text-start">
+                <i class="bi bi-lightbulb-fill text-warning me-1"></i>
+                <strong>How Exception Handling Works:</strong> This page is caught and displayed by ASP.NET Core's
+                <code>app.UseExceptionHandler("/Home/Error")</code> pipeline middleware. Rather than crashing the server or displaying raw stack traces to users, errors are safely logged and converted into a user-friendly interface.
+            </div>
+
+            <div class="d-flex justify-content-center gap-2">
+                <a asp-controller="Home" asp-action="Index" class="btn btn-primary px-4">
+                    <i class="bi bi-house-door me-1"></i> Return Home
+                </a>
+                <a asp-controller="Employee" asp-action="Index" class="btn btn-outline-secondary px-3">
+                    Employee Directory
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

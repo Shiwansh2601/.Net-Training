@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ViewData["Title"] is dynamically injected by child Razor views -->
+    <title>@ViewData["Title"] - Employee Management System</title>
+
+    <!-- Bootstrap 5 CSS (from local wwwroot library) -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <!-- Bootstrap Icons CDN for clean, modern iconography -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <!-- Custom site styling -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <!-- ========================================================================= -->
+    <!-- NAVIGATION BAR -->
+    <!-- ========================================================================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm py-2">
+            <div class="container-fluid px-4">
+                <!-- Brand logo with Tag Helper asp-controller & asp-action -->
+                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" asp-controller="Employee" asp-action="Index">
+                    <i class="bi bi-person-badge-fill fs-4 text-warning"></i>
+                    <span>EmployeeHub <small class="fw-light fs-6 opacity-75">| .NET MVC</small></span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                        aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <!-- Left-aligned Nav Links -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <!-- asp-controller and asp-action generate clean URLs without hardcoding paths -->
+                            <a class="nav-link text-white fw-medium" asp-controller="Home" asp-action="Index">
+                                <i class="bi bi-house-door me-1"></i> Home
+                            </a>
+                        </li>
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-white fw-medium" asp-controller="Employee" asp-action="Index">
+                                    <i class="bi bi-people me-1"></i> Employee Directory
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white fw-medium" asp-controller="Employee" asp-action="Create">
+                                    <i class="bi bi-person-plus me-1"></i> Add Employee
+                                </a>
+                            </li>
+                        }
+                    </ul>
+
+                    <!-- Right-aligned Auth & User Status -->
+                    <ul class="navbar-nav ms-auto align-items-center gap-2">
+                        @* Razor Conditional Rendering based on Authentication state *@
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item d-flex align-items-center gap-2 text-white me-2">
+                                <span class="badge @(User.IsInRole("Admin") ? "bg-warning text-dark" : "bg-info text-dark") px-2 py-1">
+                                    <i class="bi @(User.IsInRole("Admin") ? "bi-shield-check" : "bi-person") me-1"></i>
+                                    @* Reads user role claim directly in Razor *@
+                                    @(User.IsInRole("Admin") ? "Admin" : "Standard User")
+                                </span>
+                                <span class="fw-semibold">@User.Identity.Name</span>
+                            </li>
+                            <li class="nav-item">
+                                <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-outline-light btn-sm d-flex align-items-center gap-1">
+                                        <i class="bi bi-box-arrow-right"></i> Sign Out
+                                    </button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-outline-light btn-sm me-2" asp-controller="Account" asp-action="Login">
+                                    <i class="bi bi-box-arrow-in-right me-1"></i> Sign In
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-warning btn-sm text-dark fw-bold" asp-controller="Account" asp-action="Register">
+                                    <i class="bi bi-person-check-fill me-1"></i> Register
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================================================================= -->
+    <!-- GLOBAL NOTIFICATION BANNER (TempData Messages) -->
+    <!-- ========================================================================= -->
+    <div class="container-fluid px-4 mt-3">
+        @* TempData preserves notifications across HTTP Redirects *@
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show shadow-sm d-flex align-items-center" role="alert">
+                <i class="bi bi-check-circle-fill fs-5 me-2"></i>
+                <div class="flex-grow-1">@TempData["SuccessMessage"]</div>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show shadow-sm d-flex align-items-center" role="alert">
+                <i class="bi bi-exclamation-triangle-fill fs-5 me-2"></i>
+                <div class="flex-grow-1">@TempData["ErrorMessage"]</div>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- MAIN CONTENT BODY (RenderBody renders the child view) -->
+    <!-- ========================================================================= -->
+    <main role="main" class="container-fluid px-4 flex-grow-1 py-3">
+        @RenderBody()
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================================================= -->
+    <footer class="footer bg-white border-top py-3 mt-auto text-muted">
+        <div class="container-fluid px-4 d-flex flex-column flex-sm-row justify-content-between align-items-center">
+            <span>&copy; @DateTime.Now.Year - Employee Management System (.NET 10 MVC + EF Core + SQL Server)</span>
+            <div class="small">
+                <span>Architecture: <strong class="text-primary">Model-View-Controller</strong> | Razor UI Engine</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & jQuery Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Application JS -->
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <!-- RenderSection allows child views to inject their own script blocks (e.g. Validation scripts) -->
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

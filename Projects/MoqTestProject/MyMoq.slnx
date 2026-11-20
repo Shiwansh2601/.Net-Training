@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/DummyProject2/">
+    <Project Path="DummyProject2/DummyProject.csproj" />
+  </Folder>
+  <Project Path="DummyProject.tests/DummyProject.tests.csproj" />
+</Solution>

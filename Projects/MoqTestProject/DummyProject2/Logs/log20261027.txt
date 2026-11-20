@@ -1,0 +1,424 @@
+2026-10-27 11:27:12.530 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:27:12.597 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:27:12.599 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:27:12.602 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:27:36.908 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.html - null null
+2026-10-27 11:27:37.078 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 105.1017 ms
+2026-10-27 11:27:37.092 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.html - 304 null null 186.2028ms
+2026-10-27 11:27:37.141 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.js - null null
+2026-10-27 11:27:37.141 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.css - null null
+2026-10-27 11:27:37.141 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - null null
+2026-10-27 11:27:37.141 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-27 11:27:37.153 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - null null
+2026-10-27 11:27:37.159 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 3.1130 ms
+2026-10-27 11:27:37.180 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 23.1800 ms
+2026-10-27 11:27:37.180 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 10.2323 ms
+2026-10-27 11:27:37.182 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 1.6068 ms
+2026-10-27 11:27:37.186 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.js - 304 null null 44.8632ms
+2026-10-27 11:27:37.196 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.css - 304 null null 55.3966ms
+2026-10-27 11:27:37.198 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - 304 null null 56.6474ms
+2026-10-27 11:27:37.206 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 44.2847 ms
+2026-10-27 11:27:37.207 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - 304 null null 54.3438ms
+2026-10-27 11:27:37.240 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - 304 null null 99.1121ms
+2026-10-27 11:27:37.542 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - null null
+2026-10-27 11:27:37.720 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 173.3066 ms
+2026-10-27 11:27:37.725 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 182.7206ms
+2026-10-27 11:28:22.259 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/api/Department/Get/19999999999 - null null
+2026-10-27 11:28:22.268 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-10-27 11:28:22.281 +05:30 [INF] Executing endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:28:22.315 +05:30 [INF] Route matched with {action = "GetById", controller = "Department"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetById(Int32) on controller DummyProject.Controllers.DepartmentController (DummyProject).
+2026-10-27 11:28:22.515 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-10-27 11:28:22.560 +05:30 [INF] Executed action DummyProject.Controllers.DepartmentController.GetById (DummyProject) in 240.4108ms
+2026-10-27 11:28:22.561 +05:30 [INF] Executed endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:28:22.562 +05:30 [INF] HTTP GET /api/Department/Get/19999999999 responded 400 in 297.1862 ms
+2026-10-27 11:28:22.565 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/api/Department/Get/19999999999 - 400 null application/problem+json; charset=utf-8 306.2837ms
+2026-10-27 11:29:56.894 +05:30 [INF] Application is shutting down...
+2026-10-27 11:30:13.333 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:30:13.389 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:30:13.391 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:30:13.392 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:30:18.685 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.html - null null
+2026-10-27 11:30:18.821 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 100.9499 ms
+2026-10-27 11:30:18.831 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.html - 304 null null 146.8497ms
+2026-10-27 11:30:18.885 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - null null
+2026-10-27 11:30:18.887 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.js - null null
+2026-10-27 11:30:18.887 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.css - null null
+2026-10-27 11:30:18.887 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-27 11:30:18.895 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 1.2617 ms
+2026-10-27 11:30:18.911 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 19.9484 ms
+2026-10-27 11:30:18.911 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 13.4625 ms
+2026-10-27 11:30:18.911 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 3.7346 ms
+2026-10-27 11:30:18.914 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.js - 304 null null 27.1361ms
+2026-10-27 11:30:18.920 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - 304 null null 39.4753ms
+2026-10-27 11:30:18.921 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.css - 304 null null 33.8601ms
+2026-10-27 11:30:18.922 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - 304 null null 35.1152ms
+2026-10-27 11:30:18.932 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - null null
+2026-10-27 11:30:18.979 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 21.1674 ms
+2026-10-27 11:30:18.981 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - 304 null null 49.0879ms
+2026-10-27 11:30:19.191 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - null null
+2026-10-27 11:30:19.297 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - null null
+2026-10-27 11:30:19.389 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 0.6024 ms
+2026-10-27 11:30:19.394 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - 304 null null 203.1672ms
+2026-10-27 11:30:19.565 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 174.3830 ms
+2026-10-27 11:30:19.593 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 296.1858ms
+2026-10-27 11:30:29.842 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/api/Department/Get/2 - null null
+2026-10-27 11:30:29.851 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-10-27 11:30:29.864 +05:30 [INF] Executing endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:30:29.890 +05:30 [INF] Route matched with {action = "GetById", controller = "Department"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetById(Int32) on controller DummyProject.Controllers.DepartmentController (DummyProject).
+2026-10-27 11:30:42.994 +05:30 [ERR] An error occurred using the connection to database 'DummyProject2s' on server '(localdb)\MSSQLLocalDB'.
+2026-10-27 11:30:43.033 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'DummyProject.Data.DummyProjectContext'.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "DummyProject2s" requested by the login. The login failed.
+Login failed for user 'SHIWANSH2812\shiwa'.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+ClientConnectionId:e63a496e-fb41-4bda-b659-e9e88c6024aa
+Error Number:4060,State:1,Class:11
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "DummyProject2s" requested by the login. The login failed.
+Login failed for user 'SHIWANSH2812\shiwa'.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+ClientConnectionId:e63a496e-fb41-4bda-b659-e9e88c6024aa
+Error Number:4060,State:1,Class:11
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+2026-10-27 11:30:43.048 +05:30 [ERR] Error while fetching Department 2
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "DummyProject2s" requested by the login. The login failed.
+Login failed for user 'SHIWANSH2812\shiwa'.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+ClientConnectionId:e63a496e-fb41-4bda-b659-e9e88c6024aa
+Error Number:4060,State:1,Class:11
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method15(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at DummyProject.Repositories.DepartmentRepository.DummyProject.Repositories.IDepartmentRepository.GetById(Int32 Id) in C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2\Repositories\DepartmentRepository.cs:line 58
+2026-10-27 11:30:43.088 +05:30 [INF] Executed action DummyProject.Controllers.DepartmentController.GetById (DummyProject) in 13191.462ms
+2026-10-27 11:30:43.103 +05:30 [INF] Executed endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:30:43.121 +05:30 [ERR] HTTP GET /api/Department/Get/2 responded 500 in 13273.8814 ms
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "DummyProject2s" requested by the login. The login failed.
+Login failed for user 'SHIWANSH2812\shiwa'.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+ClientConnectionId:e63a496e-fb41-4bda-b659-e9e88c6024aa
+Error Number:4060,State:1,Class:11
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method15(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at DummyProject.Repositories.DepartmentRepository.DummyProject.Repositories.IDepartmentRepository.GetById(Int32 Id) in C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2\Repositories\DepartmentRepository.cs:line 58
+   at DummyProject.Controllers.DepartmentController.GetById(Int32 Id) in C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2\Controllers\DepartmentController.cs:line 32
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-10-27 11:30:43.156 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open database "DummyProject2s" requested by the login. The login failed.
+Login failed for user 'SHIWANSH2812\shiwa'.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, IDbConnectionPool pool, Func`3 accessTokenCallback)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionPoolGroupProviderInfo poolGroupProviderInfo, IDbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(IDbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.SqlClient.ConnectionPool.WaitHandleDbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 taskCompletionSource, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+ClientConnectionId:e63a496e-fb41-4bda-b659-e9e88c6024aa
+Error Number:4060,State:1,Class:11
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method15(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at DummyProject.Repositories.DepartmentRepository.DummyProject.Repositories.IDepartmentRepository.GetById(Int32 Id) in C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2\Repositories\DepartmentRepository.cs:line 58
+   at DummyProject.Controllers.DepartmentController.GetById(Int32 Id) in C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2\Controllers\DepartmentController.cs:line 32
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-10-27 11:30:43.214 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/api/Department/Get/2 - 500 null text/plain; charset=utf-8 13372.8189ms
+2026-10-27 11:31:35.288 +05:30 [INF] Application is shutting down...
+2026-10-27 11:34:03.923 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:34:03.968 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:34:03.968 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:34:03.968 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:34:39.516 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.html - null null
+2026-10-27 11:34:39.619 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 75.8881 ms
+2026-10-27 11:34:39.625 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.html - 304 null null 109.996ms
+2026-10-27 11:34:39.654 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - null null
+2026-10-27 11:34:39.664 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.css - null null
+2026-10-27 11:34:39.665 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - null null
+2026-10-27 11:34:39.669 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-27 11:34:39.669 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.js - null null
+2026-10-27 11:34:39.670 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 0.6519 ms
+2026-10-27 11:34:39.671 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.js - 304 null null 1.4962ms
+2026-10-27 11:34:39.673 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 18.3323 ms
+2026-10-27 11:34:39.673 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 5.5996 ms
+2026-10-27 11:34:39.674 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - 304 null null 20.6607ms
+2026-10-27 11:34:39.674 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.css - 304 null null 9.3566ms
+2026-10-27 11:34:39.674 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 5.2484 ms
+2026-10-27 11:34:39.674 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - 304 null null 5.5129ms
+2026-10-27 11:34:39.692 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 24.7117 ms
+2026-10-27 11:34:39.692 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - 304 null null 27.1052ms
+2026-10-27 11:34:39.837 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - null null
+2026-10-27 11:34:39.852 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - null null
+2026-10-27 11:34:39.853 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 0.9992 ms
+2026-10-27 11:34:39.853 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - 304 null null 1.389ms
+2026-10-27 11:34:40.082 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 244.4033 ms
+2026-10-27 11:34:40.082 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 244.8093ms
+2026-10-27 11:34:49.121 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/api/Department/Get/1 - null null
+2026-10-27 11:34:49.130 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-10-27 11:34:49.133 +05:30 [INF] Executing endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:34:49.150 +05:30 [INF] Route matched with {action = "GetById", controller = "Department"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetById(Int32) on controller DummyProject.Controllers.DepartmentController (DummyProject).
+2026-10-27 11:34:50.695 +05:30 [INF] Executed DbCommand (68ms) [Parameters=[@Id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [d].[DepartmentId], [d].[DepartmentLocation], [d].[DepartmentName]
+FROM [departments] AS [d]
+WHERE [d].[DepartmentId] = @Id
+2026-10-27 11:34:50.788 +05:30 [INF] Department Info fetched for DepartmentId: 1
+2026-10-27 11:34:50.794 +05:30 [INF] Executing OkObjectResult, writing value of type 'DummyProject.Models.Department'.
+2026-10-27 11:34:50.814 +05:30 [INF] Executed action DummyProject.Controllers.DepartmentController.GetById (DummyProject) in 1661.4872ms
+2026-10-27 11:34:50.814 +05:30 [INF] Executed endpoint 'DummyProject.Controllers.DepartmentController.GetById (DummyProject)'
+2026-10-27 11:34:50.814 +05:30 [INF] HTTP GET /api/Department/Get/1 responded 200 in 1688.7967 ms
+2026-10-27 11:34:50.822 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/api/Department/Get/1 - 200 null application/json; charset=utf-8 1701.0878ms
+2026-10-27 11:35:35.574 +05:30 [INF] Application is shutting down...
+2026-10-27 11:38:05.689 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:38:05.740 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:38:05.741 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:38:05.741 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:41:20.897 +05:30 [INF] Application is shutting down...
+2026-10-27 11:41:31.902 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:41:31.941 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:41:31.941 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:41:31.941 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:45:01.721 +05:30 [INF] Application is shutting down...
+2026-10-27 11:45:20.029 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:45:20.086 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:45:20.087 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:45:20.089 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:47:51.052 +05:30 [INF] Application is shutting down...
+2026-10-27 11:48:04.297 +05:30 [INF] Now listening on: http://localhost:5072
+2026-10-27 11:48:04.349 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-27 11:48:04.352 +05:30 [INF] Hosting environment: Development
+2026-10-27 11:48:04.354 +05:30 [INF] Content root path: C:\Users\shiwa\Desktop\HCL Training\Projects\MoqTestProject\DummyProject2
+2026-10-27 11:54:26.235 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.html - null null
+2026-10-27 11:54:26.382 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 105.6688 ms
+2026-10-27 11:54:26.398 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.html - 304 null null 165.1237ms
+2026-10-27 11:54:26.447 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.css - null null
+2026-10-27 11:54:26.448 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.js - null null
+2026-10-27 11:54:26.448 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - null null
+2026-10-27 11:54:26.449 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-27 11:54:26.480 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - null null
+2026-10-27 11:54:26.567 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 72.0540 ms
+2026-10-27 11:54:26.569 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 2.2207 ms
+2026-10-27 11:54:26.620 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.js - 304 null null 172.5873ms
+2026-10-27 11:54:26.616 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 6.9001 ms
+2026-10-27 11:54:26.617 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 44.4024 ms
+2026-10-27 11:54:26.618 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.css - 304 null null 171.0948ms
+2026-10-27 11:54:26.607 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 19.2783 ms
+2026-10-27 11:54:26.642 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - 304 null null 161.4595ms
+2026-10-27 11:54:26.651 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - 304 null null 202.6325ms
+2026-10-27 11:54:26.665 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - 304 null null 216.0252ms
+2026-10-27 11:54:26.823 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - null null
+2026-10-27 11:54:26.833 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - null null
+2026-10-27 11:54:26.850 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 1.1693 ms
+2026-10-27 11:54:26.860 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - 304 null null 26.9047ms
+2026-10-27 11:54:27.085 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 236.3265 ms
+2026-10-27 11:54:27.091 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 268.559ms
+2026-10-27 11:55:23.337 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.html - null null
+2026-10-27 11:55:23.342 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 0.6470 ms
+2026-10-27 11:55:23.345 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.html - 304 null null 7.5969ms
+2026-10-27 11:55:23.392 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.css - null null
+2026-10-27 11:55:23.427 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - null null
+2026-10-27 11:55:23.429 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - null null
+2026-10-27 11:55:23.445 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - null null
+2026-10-27 11:55:23.449 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 0.2156 ms
+2026-10-27 11:55:23.451 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 0.1376 ms
+2026-10-27 11:55:23.459 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 0.7090 ms
+2026-10-27 11:55:23.464 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 0.2949 ms
+2026-10-27 11:55:23.466 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.css - 304 null null 73.4647ms
+2026-10-27 11:55:23.469 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-standalone-preset.js - 304 null null 41.7374ms
+2026-10-27 11:55:23.471 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui-bundle.js - 304 null null 41.6495ms
+2026-10-27 11:55:23.479 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/swagger-ui.css - 304 null null 34.7545ms
+2026-10-27 11:55:23.493 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/index.js - null null
+2026-10-27 11:55:23.626 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 0.4311 ms
+2026-10-27 11:55:23.930 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/index.js - 304 null null 437.7499ms
+2026-10-27 11:55:23.998 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - null null
+2026-10-27 11:55:24.101 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - null null
+2026-10-27 11:55:24.153 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 0.1858 ms
+2026-10-27 11:55:24.169 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/favicon-32x32.png - 304 null null 171.2702ms
+2026-10-27 11:55:24.184 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 18.9401 ms
+2026-10-27 11:55:24.200 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5072/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 99.7304ms
+2026-10-27 12:01:15.433 +05:30 [INF] Application is shutting down...

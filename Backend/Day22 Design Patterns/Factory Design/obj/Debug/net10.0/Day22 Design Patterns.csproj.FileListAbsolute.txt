@@ -1,0 +1,14 @@
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\bin\Debug\net10.0\Day22 Design Patterns.exe
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\bin\Debug\net10.0\Day22 Design Patterns.deps.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\bin\Debug\net10.0\Day22 Design Patterns.runtimeconfig.json
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\bin\Debug\net10.0\Day22 Design Patterns.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\bin\Debug\net10.0\Day22 Design Patterns.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.AssemblyInfoInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.AssemblyInfo.cs
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.csproj.CoreCompileInputs.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\refint\Day22 Design Patterns.dll
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.pdb
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\Day22 Design Patterns.genruntimeconfig.cache
+C:\Users\shiwa\Desktop\HCL Training\Backend\Day22 Design Patterns\obj\Debug\net10.0\ref\Day22 Design Patterns.dll

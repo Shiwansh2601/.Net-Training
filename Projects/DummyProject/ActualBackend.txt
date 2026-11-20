@@ -1,0 +1,59 @@
+
+
+Department                        Employee
+  DId  (Pk)                        DId(FK)
+                                   EId(Pk)
+
+  List<Employee>                   Department Department
+
+
+Code First Approach--------------------------------------------------------------------------------------
+
+ 
+  public  class Department
+{
+    public int DepartmentId { get; set; }
+
+    public string DepartmentName { get; set; } = null!;
+
+    public string DepartmentLocation { get; set; } = null!;
+
+    List<Employee>Employees {get;set;}=new List<Employee>();  // One to Many Relationship
+}
+
+
+
+public class Employee
+    {
+        public int EId { get; set; }
+        public string EName { get; set; }=null!;
+        public string EDesignation { get; set; }=null!;
+
+        public int DId{get ;set;}    // Foreign Key
+
+        public Department department{get ; set;}  // One to one (Navigation)
+    }
+
+
+    DB First Approach--------------------------------------------------------------------------------------
+
+    CREATE TABLE Department
+(
+    DepartmentId INT PRIMARY KEY IDENTITY(1,1),
+    DepartmentName VARCHAR(100) NOT NULL,
+    DeptLocation VARCHAR(100)
+);
+
+
+CREATE TABLE Employee
+(
+    EmployeeId INT PRIMARY KEY IDENTITY(1,1),
+    EmployeeName VARCHAR(100) NOT NULL,
+    Designation VARCHAR(100),
+    Salary INT,
+    DepartmentId INT NOT NULL,
+
+    CONSTRAINT FK_Employee_Department
+    FOREIGN KEY (DepartmentId)
+    REFERENCES Department(DepartmentId)
+);
